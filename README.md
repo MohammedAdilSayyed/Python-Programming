@@ -25,7 +25,7 @@ print(result.stdout)
 
 `PyWinRM`
 A Python library that can be used to automate Windows Remote Management tasks, which can be used to automate Windows server configuration and management.
-![fabric](images/pywinrm.png)
+![pywinrm](images/pywinrm.png)
 
 `Pulumi`
 Pulumi is a cloud infrastructure as code (CIaC) tool that lets you define and manage cloud resources in a variety of programming languages, including Python.
@@ -49,4 +49,4 @@ server = ec2.Instance('server',
 pulumi.export('ip_address', server.public_ip)
 ```
 In this example, we're using the Pulumi Python SDK to define an EC2 instance on AWS. We specify the instance type, the AMI ID, and some tags for the instance, and then export the instance's public IP address. ou can then use the Pulumi CLI to deploy this infrastructure, which will create the EC2 instance on AWS. You can also use the Pulumi CLI to manage your infrastructure over time, making changes and updates as needed.
-![pulumi](images/pulumi.png)
+![pulumi](images\pulumi.png)
